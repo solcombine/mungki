@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pixabay": {
+      "command": "npx",
+      "args": ["mcp-pixabay-server"],
+      "env": {
+        "PIXABAY_API_KEY": "50901604-62e695d4e2106cc59c64a258b"
+      }
+    }
+  }
+} 

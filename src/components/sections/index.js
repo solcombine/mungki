@@ -1,0 +1,7 @@
+export { default as Preloader } from './Preloader'
+export { default as HeroSection } from './HeroSection'
+export { default as FeaturedSection } from './FeaturedSection'
+export { default as VideoSection } from './VideoSection'
+export { default as FunFactsSection } from './FunFactsSection'
+export { default as BestDealSection } from './BestDealSection'
+export { default as PropertiesPreviewSection } from './PropertiesPreviewSection' 

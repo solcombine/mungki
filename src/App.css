@@ -1,0 +1,283 @@
+@import url('/vendor/bootstrap/css/bootstrap.min.css');
+@import url('/assets/css/fontawesome.css');
+@import url('/assets/css/templatemo-villa-agency.css');
+@import url('/assets/css/owl.css');
+@import url('/assets/css/animate.css');
+
+/* 전역 리셋 및 중앙 정렬 */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* 전체 컨테이너 중앙 정렬 */
+.container {
+  max-width: 1200px;
+  margin: 0 auto !important;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* 섹션별 중앙 정렬 보장 */
+.section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.section .container {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* 메인 배너 중앙 정렬 */
+.main-banner {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* 헤더 중앙 정렬 */
+.header-area .container,
+.sub-header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Fun Facts 섹션 중앙 정렬 */
+.fun-facts .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 반응형 중앙 정렬 */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    max-width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* Dermatology Clinic - Tailwind CSS Components */
+
+/* Carousel/Slider Components */
+.carousel-item {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-item-1 {
+  background-image: url('/assets/images/hospital-building.jpg');
+}
+
+.carousel-item-2 {
+  background-image: url('/assets/images/doctor-professional.jpg');
+}
+
+.carousel-item-3 {
+  background-image: url('/assets/images/operating-room.jpg');
+}
+
+.carousel-text {
+  text-align: center;
+  color: white;
+}
+
+.carousel-category {
+  font-size: 1.125rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.carousel-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .carousel-category {
+    font-size: 1.25rem;
+  }
+  
+  .carousel-title {
+    font-size: 3.75rem;
+  }
+}
+
+/* Info Table */
+.info-table ul {
+  @apply list-none p-0 m-0;
+}
+
+.info-table li {
+  @apply flex items-center gap-4 mb-6 last:mb-0;
+}
+
+.info-table li img {
+  @apply w-12 h-12 object-contain;
+}
+
+.info-table li h4 {
+  @apply text-lg font-semibold text-gray-900;
+}
+
+.info-table li span {
+  @apply text-sm text-gray-600 font-normal block;
+}
+
+/* Accordion Styles */
+.accordion-button {
+  @apply bg-white border-0 text-left font-medium text-gray-900 py-4 px-0;
+}
+
+.accordion-button:not(.collapsed) {
+  @apply bg-white text-teal-600;
+}
+
+.accordion-body {
+  @apply text-gray-600 leading-relaxed;
+}
+
+/* Navigation Tabs */
+.nav-tabs .nav-link {
+  @apply bg-gray-100 text-gray-700 border-0 rounded-lg mr-2 py-3 px-6 font-medium transition-all duration-300;
+}
+
+.nav-tabs .nav-link.active {
+  @apply bg-teal-600 text-white;
+}
+
+/* Counter Animation */
+.counter {
+  @apply text-center py-8;
+}
+
+.count-number {
+  @apply text-4xl md:text-5xl font-bold text-teal-600 mb-2;
+}
+
+.count-text {
+  @apply text-gray-600 font-medium;
+}
+
+/* Treatment Item */
+.treatment-item {
+  @apply bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl;
+}
+
+.treatment-item img {
+  @apply w-full h-64 object-cover transition-transform duration-300 hover:scale-110;
+}
+
+.treatment-content {
+  @apply p-6;
+}
+
+.treatment-category {
+  @apply bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.treatment-title {
+  @apply text-lg font-semibold text-gray-900 mb-2;
+}
+
+.treatment-features {
+  @apply grid grid-cols-2 gap-2 text-sm text-gray-600 mb-4;
+}
+
+.treatment-features li {
+  @apply flex items-center gap-2;
+}
+
+.treatment-price {
+  @apply text-2xl font-bold text-teal-600;
+}
+
+/* Custom Background Classes */
+.bg-contact-bg {
+  background-image: url('/assets/images/hospital-building.jpg');
+}
+
+.bg-page-heading {
+  background-image: url('/assets/images/doctor-professional.jpg');
+}
+
+.bg-video-bg {
+  background-image: url('/assets/images/operating-room.jpg');
+}
+
+/* Hover Effects */
+.hover-lift {
+  @apply transition-transform duration-300 hover:translate-y-[-2px];
+}
+
+.hover-scale {
+  @apply transition-transform duration-300 hover:scale-105;
+}
+
+/* Gradient Overlays */
+.gradient-overlay {
+  @apply absolute inset-0 bg-gradient-to-r from-teal-900/80 to-blue-900/70;
+}
+
+/* Button Styles */
+.btn-primary {
+  @apply bg-teal-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-700 transition-all duration-300;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-700 px-6 py-3 rounded-lg font-medium hover:bg-gray-200 transition-all duration-300;
+}
+
+/* Card Styles */
+.card-shadow {
+  @apply shadow-lg hover:shadow-xl transition-shadow duration-300;
+}
+
+.card-rounded {
+  @apply rounded-lg overflow-hidden;
+} 
